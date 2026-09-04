@@ -1,5 +1,6 @@
 Banana
 Watermelon
+Strawberry
 Mango
 litchi
 Apple
